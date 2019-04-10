@@ -5,7 +5,7 @@
 - `UInt512` / `Int512`
 - `UIntVar` / `IntVar`
 
-## Initializes new data
+## Initializes New Data
 
 ```go
 // unsigned integer
@@ -20,7 +20,7 @@ v6 := types.NewUInt128("-18446744073709551618254", 10)
 v7 := types.NewUInt128("-18446744073709551618254", 10)
 v8 := types.NewUInt128("-18446744073709551618254", 10, 32)
 ```
-## Get data value
+## Get Data Value
 
 Call method `Get()`
 ```go
@@ -28,7 +28,7 @@ v := types.NewUInt256(2)
 data := v.Get()
 ```
 
-## Set data value
+## Set Data Value
 
 Call method `Set()`
 ```go
