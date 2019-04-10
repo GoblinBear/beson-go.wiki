@@ -1,1 +1,5 @@
-Welcome to the beson-go wiki!
+# Usage
+
+## Basic type usage
+
+## Big number usage
