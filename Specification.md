@@ -29,5 +29,5 @@ content  ::=   "\x00" "\x00"                  null
              | "\x06" "\x00" array            array
              | "\x09" "\x00" map              map
 
-             | "\x0E" "\x00" byte array       Binary Data
+             | "\x0E" "\x00" binary           Binary Data
 ```
