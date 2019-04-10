@@ -12,7 +12,7 @@
 - `Slice`
 - `Map`
 
-## Initializes new data
+## Initializes New Data
 
 ```go
 // boolean
@@ -51,7 +51,7 @@ types.NewMap(map[string]types.RootType {
 })
 ```
 
-## Get data value
+## Get Data Value
 
 Call method `Get()`
 ```go
@@ -59,7 +59,7 @@ v := types.NewUInt8(2)
 data := v.Get()
 ```
 
-## Set data value
+## Set Data Value
 
 Call method `Set()`
 ```go
