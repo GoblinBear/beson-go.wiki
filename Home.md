@@ -1,5 +1,4 @@
-# Usage
+Usage
 
-## Basic type usage
-
-## Big number usage
+- [Basic type usage]()
+- [Big number usage]()
