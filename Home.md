@@ -1,4 +1,4 @@
 Usage
 
-- [Basic type](https://github.com/GoblinBear/beson-go/wiki/Basic-type)
-- [Big number]()
+- [Basic Type](https://github.com/GoblinBear/beson-go/wiki/Basic-type)
+- [Big Number](https://github.com/GoblinBear/beson-go/wiki/Big-Number)
