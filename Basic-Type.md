@@ -58,3 +58,11 @@ Call method `Get()`
 v := types.NewUInt8(2)
 data := v.Get()
 ```
+
+## Set data value
+
+Call method `Set()`
+```go
+v := types.NewUInt8(2)
+v.Set(3)
+```
