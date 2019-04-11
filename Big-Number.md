@@ -80,6 +80,6 @@ r2 := v1.And(v2)
 v1 := types.NewUInt256("256848659713813", 10)
 v2 := types.NewUInt256("1684661315868486", 10)
 
-// v1 + v2
+// v1 add v2
 r := v1.Add(v2)
 ```
