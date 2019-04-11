@@ -39,3 +39,9 @@ newValue := []byte{
 v := types.NewUInt256(2)
 v.Set(newValue)
 ```
+
+## Shift Operations
+
+## Logical Operations
+
+## Arithmetic Operations
