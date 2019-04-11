@@ -18,8 +18,8 @@ content  ::=   "\x00" "\x00"                  null
              | "\x03" "\x02" uint128          128-bit unsigned integer
              | "\x03" "\x04" uint8            8-bit unsigned integer
              | "\x03" "\x05" uint16           16-bit unsigned integer
-             | "\x03" "\x06" uint256           256-bit unsigned integer
-             | "\x03" "\x07" uint512           512-bit unsigned integer
+             | "\x03" "\x06" uint256          256-bit unsigned integer
+             | "\x03" "\x07" uint512          512-bit unsigned integer
              | "\x03" "\xFF" uintvar          n-bit unsigned integer
              
              | "\x04" "\x00" float64          64-bit floating point value
