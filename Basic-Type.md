@@ -16,36 +16,36 @@
 
 ```go
 // boolean
-types.NewBool(true)
-types.NewBool(false)
+b1 := types.NewBool(true)
+bl2 := types.NewBool(false)
 
 // unsigned integer
-types.NewUInt8(2)
-types.NewUInt16(2)
-types.NewUInt32(2)
-types.NewUInt64(2)
+un1 := types.NewUInt8(2)
+un2 := types.NewUInt16(2)
+un3 := types.NewUInt32(2)
+un4 := types.NewUInt64(2)
 
 // signed integer
-types.NewInt8(-3)
-types.NewInt16(-3)
-types.NewInt32(-3)
-types.NewInt64(-3)
+si1 := types.NewInt8(-3)
+si2 := types.NewInt16(-3)
+si3 := types.NewInt32(-3)
+si4 := types.NewInt64(-3)
 
 // float
-types.NewFloat32(0.456)
-types.NewFloat64(0.456)
+f1 := types.NewFloat32(0.456)
+f2 := types.NewFloat64(0.456)
 
 // string
-types.NewString("Hello world")
+str := types.NewString("Hello world")
 
 // slice
-types.NewSlice([]types.RootType { 
+slc := types.NewSlice([]types.RootType { 
     types.NewFloat32(0.456),
     types.NewInt32(-3),
 })
 
 // map
-types.NewMap(map[string]types.RootType { 
+m := types.NewMap(map[string]types.RootType { 
     types.NewUInt8(2),
     types.NewBool(false),
 })
