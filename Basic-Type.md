@@ -17,7 +17,7 @@
 ```go
 // boolean
 b1 := types.NewBool(true)
-bl2 := types.NewBool(false)
+b2 := types.NewBool(false)
 
 // unsigned integer
 un1 := types.NewUInt8(2)
