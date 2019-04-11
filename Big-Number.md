@@ -42,6 +42,44 @@ v.Set(newValue)
 
 ## Shift Operations
 
+- `LShift()`
+- `RShift()`
+
+```go
+v1 := types.NewUInt256("256848659713813", 10)
+v2 := v1.LShift(13)
+```
+
 ## Logical Operations
 
+- `Not()`
+- `And()`
+- `Or()`
+- `Xor()`
+
+```go
+v1 := types.NewUInt256("256848659713813", 10)
+v2 := types.NewUInt256("1684661315868486", 10)
+
+// not v1
+r1 := v1.Not()
+
+// v1 and v2
+r2 := v1.And(v2)
+```
+
 ## Arithmetic Operations
+
+- `Add()`
+- `Sub()`
+- `Multiply()`
+- `Divide()`
+- `Modulo()`
+
+```go
+v1 := types.NewUInt256("256848659713813", 10)
+v2 := types.NewUInt256("1684661315868486", 10)
+
+// v1 + v2
+r := v1.Add(v2)
+```
